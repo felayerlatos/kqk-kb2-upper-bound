@@ -1,0 +1,34 @@
+# Per-board CPU results (n=9,11,...,71); n=73 uses compact CUDA.
+summary n=9 exact=11 kb2=11 budget=11 within=1 maxTable=11 replies=6 seconds=0.019 peakBytes=5619712 mismatches=0
+summary n=11 exact=14 kb2=14 budget=14 within=1 maxTable=14 replies=6 seconds=0.384 peakBytes=5824512 mismatches=0
+summary n=13 exact=17 kb2=17 budget=17 within=1 maxTable=17 replies=6 seconds=0.454 peakBytes=6868992 mismatches=0
+summary n=15 exact=20 kb2=20 budget=20 within=1 maxTable=20 replies=6 seconds=0.511 peakBytes=8450048 mismatches=0
+summary n=17 exact=23 kb2=23 budget=23 within=1 maxTable=23 replies=6 seconds=0.596 peakBytes=11722752 mismatches=0
+summary n=19 exact=26 kb2=26 budget=26 within=1 maxTable=26 replies=6 seconds=0.741 peakBytes=17408000 mismatches=0
+summary n=21 exact=29 kb2=29 budget=29 within=1 maxTable=29 replies=6 seconds=0.910 peakBytes=27230208 mismatches=0
+summary n=23 exact=32 kb2=32 budget=32 within=1 maxTable=32 replies=6 seconds=1.171 peakBytes=43163648 mismatches=0
+summary n=25 exact=35 kb2=35 budget=35 within=1 maxTable=35 replies=6 seconds=1.543 peakBytes=67227648 mismatches=0
+summary n=27 exact=38 kb2=38 budget=38 within=1 maxTable=38 replies=6 seconds=2.105 peakBytes=103317504 mismatches=0
+summary n=29 exact=41 kb2=41 budget=41 within=1 maxTable=41 replies=6 seconds=2.765 peakBytes=155697152 mismatches=0
+summary n=31 exact=44 kb2=44 budget=44 within=1 maxTable=44 replies=6 seconds=3.697 peakBytes=229408768 mismatches=0
+summary n=33 exact=47 kb2=47 budget=47 within=1 maxTable=47 replies=6 seconds=5.429 peakBytes=331038720 mismatches=0
+summary n=35 exact=50 kb2=50 budget=50 within=1 maxTable=50 replies=6 seconds=7.072 peakBytes=468500480 mismatches=0
+summary n=37 exact=53 kb2=53 budget=53 within=1 maxTable=53 replies=6 seconds=10.297 peakBytes=651239424 mismatches=0
+summary n=39 exact=56 kb2=56 budget=56 within=1 maxTable=56 replies=6 seconds=13.872 peakBytes=890744832 mismatches=0
+summary n=41 exact=59 kb2=59 budget=59 within=1 maxTable=59 replies=6 seconds=18.574 peakBytes=1199763456 mismatches=0
+summary n=43 exact=62 kb2=62 budget=62 within=1 maxTable=62 replies=6 seconds=21.188 peakBytes=1594060800 mismatches=0
+summary n=45 exact=65 kb2=65 budget=65 within=1 maxTable=65 replies=6 seconds=26.307 peakBytes=2091143168 mismatches=0
+summary n=47 exact=68 kb2=68 budget=68 within=1 maxTable=68 replies=6 seconds=33.613 peakBytes=2711724032 mismatches=0
+summary n=49 exact=71 kb2=71 budget=71 within=1 maxTable=71 replies=6 seconds=42.386 peakBytes=3479674880 mismatches=0
+summary n=51 exact=74 kb2=74 budget=74 within=1 maxTable=74 replies=6 seconds=54.872 peakBytes=4421062656 mismatches=0
+summary n=53 exact=77 kb2=77 budget=77 within=1 maxTable=77 replies=6 seconds=65.532 peakBytes=5565624320 mismatches=0
+summary n=55 exact=80 kb2=80 budget=80 within=1 maxTable=80 replies=6 seconds=77.673 peakBytes=6947545088 mismatches=0
+summary n=57 exact=83 kb2=83 budget=83 within=1 maxTable=83 replies=6 seconds=94.365 peakBytes=8604979200 mismatches=0
+summary n=59 exact=86 kb2=86 budget=86 within=1 maxTable=86 replies=6 seconds=114.299 peakBytes=10579070976 mismatches=0
+summary n=61 exact=89 kb2=89 budget=89 within=1 maxTable=89 replies=6 seconds=138.487 peakBytes=12917796864 mismatches=0
+summary n=63 exact=92 kb2=92 budget=92 within=1 maxTable=92 replies=6 seconds=240.967 peakBytes=15673282560 mismatches=0
+summary n=65 exact=95 kb2=95 budget=95 within=1 maxTable=95 replies=6 seconds=199.490 peakBytes=18901721088 mismatches=0
+summary n=67 exact=98 kb2=98 budget=98 within=1 maxTable=98 replies=6 seconds=262.361 peakBytes=22666833920 mismatches=0
+summary n=69 exact=101 kb2=101 budget=101 within=1 maxTable=101 replies=6 seconds=345.861 peakBytes=27037519872 mismatches=0
+summary n=71 exact=104 kb2=104 budget=104 within=1 maxTable=104 replies=6 seconds=422.541 peakBytes=32088760320 mismatches=0
+cuda n=73 exact=107 kb2=107 budget=107 maxTable=107 replies=106,106,105,105,104,106

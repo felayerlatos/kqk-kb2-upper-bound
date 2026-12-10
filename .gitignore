@@ -1,0 +1,8 @@
+.lake/
+.proof-build/
+*.olean*
+*.ilean
+*.log
+__pycache__/
+export-local.py
+choose-local.json

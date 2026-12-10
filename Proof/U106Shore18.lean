@@ -1,0 +1,253 @@
+import U91Base
+import U92Plan06
+import U92Plan08
+import U92Plan09
+import U93Rows1303
+import U93Rows1400
+import U93Rows1403
+import U93Rows1500
+import U93Rows1501
+import U93Rows1502
+import U93Rows1600
+import U93Rows1601
+import U93Rows1800
+import U93Rows1801
+import U93Rows1900
+import U96Foot1400
+
+namespace OMA.S_oeis_a225551.SolUpper106
+open KnightRun Shared SolUpper91 SolUpper92 SolUpper93 SolUpper96
+open EdgeBridge (After tr)
+set_option maxRecDepth 23000
+set_option maxHeartbeats 13500000
+set_option linter.unusedSimpArgs false
+
+private theorem shore18Node106_0 {n : ℕ} {a : ℤ} (fit : Room91 n a ⟨-12,13,15⟩) :
+    Win n 26 (tr a (1,7)) (tr a (-3,10)) (tr a (-2,6)) := by
+  simpa [place91] using
+    (link91 (k:=26) (d:=-2) (m:=true) (c:=⟨-8,4,10⟩)
+      fit (by decide) (by decide) (fun _ g => seat93_491 g))
+
+private theorem shore18Node106_1 {n : ℕ} {a : ℤ} (fit : Room91 n a ⟨-12,13,15⟩) :
+    Win n 26 (tr a (1,7)) (tr a (-3,10)) (tr a (-2,8)) := by
+  simpa [place91] using
+    (link91 (k:=26) (d:=-2) (m:=true) (c:=⟨-10,5,10⟩)
+      fit (by decide) (by decide) (fun _ g => seat93_370 g))
+
+private theorem shore18Node106_2 {n : ℕ} {a : ℤ} (fit : Room91 n a ⟨-12,13,15⟩) :
+    Win n 26 (tr a (1,7)) (tr a (-3,10)) (tr a (-1,6)) := by
+  simpa [place91] using
+    (link91 (k:=26) (d:=-1) (m:=true) (c:=⟨-8,4,10⟩)
+      fit (by decide) (by decide) (fun _ g => seat92_693 g))
+
+private theorem shore18Node106_3 {n : ℕ} {a : ℤ} (fit : Room91 n a ⟨-12,13,15⟩) :
+    Win n 26 (tr a (1,7)) (tr a (-3,10)) (tr a (-2,7)) := by
+  simpa [place91] using
+    (link91 (k:=26) (d:=-2) (m:=true) (c:=⟨-9,6,10⟩)
+      fit (by decide) (by decide) (fun _ g => seat92_946 g))
+
+private theorem shore18Node106_4 {n : ℕ} {a : ℤ} (fit : Room91 n a ⟨-12,13,15⟩) :
+    Win n 27 (tr a (1,7)) (tr a (0,10)) (tr a (-1,7)) := by
+  apply checkedMove91 (k:=26) (u:=(1,7)) (t:=(-3,10))
+    (children:=[(-2,7),(-1,6),(-2,8),(-2,6)]) fit (by decide) (by decide)
+  exact ⟨shore18Node106_3 fit, shore18Node106_2 fit, shore18Node106_1 fit, shore18Node106_0 fit, True.intro⟩
+
+private theorem shore18Node106_5 {n : ℕ} {a : ℤ} (fit : Room91 n a ⟨-12,13,15⟩) :
+    Win n 26 (tr a (0,7)) (tr a (0,10)) (tr a (-3,8)) := by
+  simpa [place91] using
+    (link91 (k:=26) (d:=-3) (m:=true) (c:=⟨-10,7,11⟩)
+      fit (by decide) (by decide) (fun _ g => seat93_1455 g))
+
+private theorem shore18Node106_6 {n : ℕ} {a : ℤ} (fit : Room91 n a ⟨-12,13,15⟩) :
+    Win n 26 (tr a (0,7)) (tr a (0,10)) (tr a (-3,9)) := by
+  simpa [place91] using
+    (link91 (k:=26) (d:=-3) (m:=true) (c:=⟨-9,7,10⟩)
+      fit (by decide) (by decide) (fun _ g => seat93_1456 g))
+
+private theorem shore18Node106_7 {n : ℕ} {a : ℤ} (fit : Room91 n a ⟨-12,13,15⟩) :
+    Win n 27 (tr a (1,7)) (tr a (0,10)) (tr a (-2,9)) := by
+  apply checkedMove91 (k:=26) (u:=(0,7)) (t:=(0,10))
+    (children:=[(-3,9),(-3,8)]) fit (by decide) (by decide)
+  exact ⟨shore18Node106_6 fit, shore18Node106_5 fit, True.intro⟩
+
+private theorem shore18Node106_8 {n : ℕ} {a : ℤ} (fit : Room91 n a ⟨-12,13,15⟩) :
+    Win n 26 (tr a (1,7)) (tr a (0,8)) (tr a (-3,6)) := by
+  simpa [place91] using
+    (link91 (k:=26) (d:=-3) (m:=true) (c:=⟨-9,4,9⟩)
+      fit (by decide) (by decide) (fun _ g => seat93_7208 g))
+
+private theorem shore18Node106_9 {n : ℕ} {a : ℤ} (fit : Room91 n a ⟨-12,13,15⟩) :
+    Win n 26 (tr a (1,7)) (tr a (0,8)) (tr a (-1,6)) := by
+  simpa [place91] using
+    (link91 (k:=26) (d:=-1) (m:=true) (c:=⟨-8,5,8⟩)
+      fit (by decide) (by decide) (fun _ g => seat93_7207 g))
+
+private theorem shore18Node106_10 {n : ℕ} {a : ℤ} (fit : Room91 n a ⟨-12,13,15⟩) :
+    Win n 26 (tr a (1,7)) (tr a (0,8)) (tr a (-3,7)) := by
+  simpa [place91] using
+    (link91 (k:=26) (d:=-3) (m:=true) (c:=⟨-9,4,9⟩)
+      fit (by decide) (by decide) (fun _ g => seat93_7209 g))
+
+private theorem shore18Node106_11 {n : ℕ} {a : ℤ} (fit : Room91 n a ⟨-12,13,15⟩) :
+    Win n 27 (tr a (1,7)) (tr a (0,10)) (tr a (-2,7)) := by
+  apply checkedMove91 (k:=26) (u:=(1,7)) (t:=(0,8))
+    (children:=[(-3,7),(-1,6),(-3,6)]) fit (by decide) (by decide)
+  exact ⟨shore18Node106_10 fit, shore18Node106_9 fit, shore18Node106_8 fit, True.intro⟩
+
+private theorem shore18Node106_12 {n : ℕ} {a : ℤ} (fit : Room91 n a ⟨-12,13,15⟩) :
+    Win n 26 (tr a (1,8)) (tr a (-2,10)) (tr a (0,6)) := by
+  simpa [place91] using
+    (link91 (k:=26) (d:=0) (m:=true) (c:=⟨-9,5,10⟩)
+      fit (by decide) (by decide) (fun _ g => seat92_859 g))
+
+private theorem shore18Node106_13 {n : ℕ} {a : ℤ} (fit : Room91 n a ⟨-12,13,15⟩) :
+    Win n 26 (tr a (1,8)) (tr a (-2,10)) (tr a (-1,6)) := by
+  simpa [place91] using
+    (link91 (k:=26) (d:=-1) (m:=true) (c:=⟨-9,5,10⟩)
+      fit (by decide) (by decide) (fun _ g => seat93_500 g))
+
+private theorem shore18Node106_14 {n : ℕ} {a : ℤ} (fit : Room91 n a ⟨-12,13,15⟩) :
+    Win n 26 (tr a (1,8)) (tr a (-2,10)) (tr a (-1,8)) := by
+  simpa [place91] using
+    (link91 (k:=26) (d:=-1) (m:=true) (c:=⟨-7,5,10⟩)
+      fit (by decide) (by decide) (fun _ g => seat92_861 g))
+
+private theorem shore18Node106_15 {n : ℕ} {a : ℤ} (fit : Room91 n a ⟨-12,13,15⟩) :
+    Win n 27 (tr a (1,8)) (tr a (0,10)) (tr a (-1,7)) := by
+  apply checkedMove91 (k:=26) (u:=(1,8)) (t:=(-2,10))
+    (children:=[(-1,8),(-1,6),(0,6)]) fit (by decide) (by decide)
+  exact ⟨shore18Node106_14 fit, shore18Node106_13 fit, shore18Node106_12 fit, True.intro⟩
+
+private theorem shore18Node106_16 {n : ℕ} {a : ℤ} (fit : Room91 n a ⟨-12,13,15⟩) :
+    Win n 27 (tr a (1,8)) (tr a (0,10)) (tr a (-2,9)) := by
+  apply checkedMove91 (k:=26) (u:=(0,7)) (t:=(0,10))
+    (children:=[(-3,9),(-3,8)]) fit (by decide) (by decide)
+  exact ⟨shore18Node106_6 fit, shore18Node106_5 fit, True.intro⟩
+
+private theorem shore18Node106_17 {n : ℕ} {a : ℤ} (fit : Room91 n a ⟨-12,13,15⟩) :
+    Win n 26 (tr a (1,8)) (tr a (0,8)) (tr a (-3,6)) := by
+  simpa [place91] using
+    (link91 (k:=26) (d:=-3) (m:=true) (c:=⟨-11,7,12⟩)
+      fit (by decide) (by decide) (fun _ g => seat93_1424 g))
+
+private theorem shore18Node106_18 {n : ℕ} {a : ℤ} (fit : Room91 n a ⟨-12,13,15⟩) :
+    Win n 26 (tr a (1,8)) (tr a (0,8)) (tr a (-1,6)) := by
+  simpa [place91] using
+    (link91 (k:=26) (d:=-1) (m:=true) (c:=⟨-8,6,8⟩)
+      fit (by decide) (by decide) (fun _ g => seat93_1351 g))
+
+private theorem shore18Node106_19 {n : ℕ} {a : ℤ} (fit : Room91 n a ⟨-12,13,15⟩) :
+    Win n 26 (tr a (1,8)) (tr a (0,8)) (tr a (-3,7)) := by
+  simpa [place91] using
+    (link91 (k:=26) (d:=-3) (m:=true) (c:=⟨-12,5,12⟩)
+      fit (by decide) (by decide) (fun _ g => seat93_1428 g))
+
+private theorem shore18Node106_20 {n : ℕ} {a : ℤ} (fit : Room91 n a ⟨-12,13,15⟩) :
+    Win n 27 (tr a (1,8)) (tr a (0,10)) (tr a (-2,7)) := by
+  apply checkedMove91 (k:=26) (u:=(1,8)) (t:=(0,8))
+    (children:=[(-3,7),(-1,6),(-3,6)]) fit (by decide) (by decide)
+  exact ⟨shore18Node106_19 fit, shore18Node106_18 fit, shore18Node106_17 fit, True.intro⟩
+
+private theorem shore18Node106_21 {n : ℕ} {a : ℤ} (fit : Room91 n a ⟨-12,13,15⟩) :
+    Win n 26 (tr a (1,9)) (tr a (-3,7)) (tr a (0,6)) := by
+  simpa [place91] using
+    (link91 (k:=26) (d:=0) (m:=true) (c:=⟨-10,5,9⟩)
+      fit (by decide) (by decide) (fun _ g => seat96_1826 g))
+
+private theorem shore18Node106_22 {n : ℕ} {a : ℤ} (fit : Room91 n a ⟨-12,13,15⟩) :
+    Win n 26 (tr a (1,9)) (tr a (-3,7)) (tr a (-1,6)) := by
+  simpa [place91] using
+    (link91 (k:=26) (d:=-1) (m:=true) (c:=⟨-9,7,9⟩)
+      fit (by decide) (by decide) (fun _ g => seat93_3041 g))
+
+private theorem shore18Node106_23 {n : ℕ} {a : ℤ} (fit : Room91 n a ⟨-12,13,15⟩) :
+    Win n 25 (tr a (1,9)) (tr a (-3,9)) (tr a (-2,7)) := by
+  simpa [place91] using
+    (link91 (k:=25) (d:=-2) (m:=true) (c:=⟨-10,6,9⟩)
+      fit (by decide) (by decide) (fun _ g => seat93_4840 g))
+
+private theorem shore18Node106_24 {n : ℕ} {a : ℤ} (fit : Room91 n a ⟨-12,13,15⟩) :
+    Win n 25 (tr a (1,9)) (tr a (-3,9)) (tr a (0,7)) := by
+  simpa [place91] using
+    (link91 (k:=25) (d:=0) (m:=true) (c:=⟨-9,7,9⟩)
+      fit (by decide) (by decide) (fun _ g => seat93_4839 g))
+
+private theorem shore18Node106_25 {n : ℕ} {a : ℤ} (fit : Room91 n a ⟨-12,13,15⟩) :
+    Win n 26 (tr a (1,9)) (tr a (-3,7)) (tr a (-1,8)) := by
+  apply checkedMove91 (k:=25) (u:=(1,9)) (t:=(-3,9))
+    (children:=[(0,7),(-2,7)]) fit (by decide) (by decide)
+  exact ⟨shore18Node106_24 fit, shore18Node106_23 fit, True.intro⟩
+
+private theorem shore18Node106_26 {n : ℕ} {a : ℤ} (fit : Room91 n a ⟨-12,13,15⟩) :
+    Win n 27 (tr a (1,9)) (tr a (0,10)) (tr a (-1,7)) := by
+  apply checkedMove91 (k:=26) (u:=(1,9)) (t:=(-3,7))
+    (children:=[(-1,8),(-1,6),(0,6)]) fit (by decide) (by decide)
+  exact ⟨shore18Node106_25 fit, shore18Node106_22 fit, shore18Node106_21 fit, True.intro⟩
+
+private theorem shore18Node106_27 {n : ℕ} {a : ℤ} (fit : Room91 n a ⟨-12,13,15⟩) :
+    Win n 26 (tr a (0,8)) (tr a (0,10)) (tr a (-3,8)) := by
+  simpa [place91] using
+    (link91 (k:=26) (d:=-3) (m:=true) (c:=⟨-11,8,12⟩)
+      fit (by decide) (by decide) (fun _ g => seat93_7264 g))
+
+private theorem shore18Node106_28 {n : ℕ} {a : ℤ} (fit : Room91 n a ⟨-12,13,15⟩) :
+    Win n 26 (tr a (0,8)) (tr a (0,10)) (tr a (-3,9)) := by
+  simpa [place91] using
+    (link91 (k:=26) (d:=-3) (m:=true) (c:=⟨-10,7,10⟩)
+      fit (by decide) (by decide) (fun _ g => seat93_7265 g))
+
+private theorem shore18Node106_29 {n : ℕ} {a : ℤ} (fit : Room91 n a ⟨-12,13,15⟩) :
+    Win n 27 (tr a (1,9)) (tr a (0,10)) (tr a (-2,9)) := by
+  apply checkedMove91 (k:=26) (u:=(0,8)) (t:=(0,10))
+    (children:=[(-3,9),(-3,8)]) fit (by decide) (by decide)
+  exact ⟨shore18Node106_28 fit, shore18Node106_27 fit, True.intro⟩
+
+private theorem shore18Node106_30 {n : ℕ} {a : ℤ} (fit : Room91 n a ⟨-12,13,15⟩) :
+    Win n 26 (tr a (1,9)) (tr a (-3,10)) (tr a (-1,6)) := by
+  simpa [place91] using
+    (link91 (k:=26) (d:=-1) (m:=true) (c:=⟨-11,8,12⟩)
+      fit (by decide) (by decide) (fun _ g => seat93_4681 g))
+
+private theorem shore18Node106_31 {n : ℕ} {a : ℤ} (fit : Room91 n a ⟨-12,13,15⟩) :
+    Win n 26 (tr a (1,9)) (tr a (-3,10)) (tr a (-2,6)) := by
+  simpa [place91] using
+    (link91 (k:=26) (d:=-2) (m:=true) (c:=⟨-10,9,13⟩)
+      fit (by decide) (by decide) (fun _ g => seat93_4771 g))
+
+private theorem shore18Node106_32 {n : ℕ} {a : ℤ} (fit : Room91 n a ⟨-12,13,15⟩) :
+    Win n 26 (tr a (1,9)) (tr a (-3,10)) (tr a (-2,8)) := by
+  simpa [place91] using
+    (link91 (k:=26) (d:=-2) (m:=true) (c:=⟨-10,5,10⟩)
+      fit (by decide) (by decide) (fun _ g => seat93_274 g))
+
+private theorem shore18Node106_33 {n : ℕ} {a : ℤ} (fit : Room91 n a ⟨-12,13,15⟩) :
+    Win n 26 (tr a (1,9)) (tr a (-3,10)) (tr a (-1,7)) := by
+  simpa [place91] using
+    (link91 (k:=26) (d:=-1) (m:=true) (c:=⟨-9,7,10⟩)
+      fit (by decide) (by decide) (fun _ g => seat93_2233 g))
+
+private theorem shore18Node106_34 {n : ℕ} {a : ℤ} (fit : Room91 n a ⟨-12,13,15⟩) :
+    Win n 27 (tr a (1,9)) (tr a (0,10)) (tr a (-2,7)) := by
+  apply checkedMove91 (k:=26) (u:=(1,9)) (t:=(-3,10))
+    (children:=[(-1,7),(-2,8),(-2,6),(-1,6)]) fit (by decide) (by decide)
+  exact ⟨shore18Node106_33 fit, shore18Node106_32 fit, shore18Node106_31 fit, shore18Node106_30 fit, True.intro⟩
+
+theorem underWesternRoof106_1_8_0 {n : ℕ} {a : ℤ} (fit : Room91 n a ⟨-12,13,15⟩) :
+    After n 27 (tr a (1,7)) (tr a (0,10)) (tr a (-1,8)) := by
+  apply checkedAfter91 (children:=[(-1,7),(-2,9),(-2,7)]) fit (by decide)
+  exact ⟨shore18Node106_4 fit, shore18Node106_7 fit, shore18Node106_11 fit, True.intro⟩
+
+theorem underWesternRoof106_1_8_1 {n : ℕ} {a : ℤ} (fit : Room91 n a ⟨-12,13,15⟩) :
+    After n 27 (tr a (1,8)) (tr a (0,10)) (tr a (-1,8)) := by
+  apply checkedAfter91 (children:=[(-1,7),(-2,9),(-2,7)]) fit (by decide)
+  exact ⟨shore18Node106_15 fit, shore18Node106_16 fit, shore18Node106_20 fit, True.intro⟩
+
+theorem underWesternRoof106_1_8_2 {n : ℕ} {a : ℤ} (fit : Room91 n a ⟨-12,13,15⟩) :
+    After n 27 (tr a (1,9)) (tr a (0,10)) (tr a (-1,8)) := by
+  apply checkedAfter91 (children:=[(-1,7),(-2,9),(-2,7)]) fit (by decide)
+  exact ⟨shore18Node106_26 fit, shore18Node106_29 fit, shore18Node106_34 fit, True.intro⟩
+
+#print axioms underWesternRoof106_1_8_0
+#print axioms underWesternRoof106_1_8_1
+#print axioms underWesternRoof106_1_8_2
+end OMA.S_oeis_a225551.SolUpper106
