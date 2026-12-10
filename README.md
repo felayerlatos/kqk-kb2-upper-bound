@@ -15,7 +15,7 @@ The [finite results](evidence/odd-9-to-73.txt) separately report exact distances
 - **5/6** of the original-clock Black replies: GPT-6.2 Astra, GPT-6.2 Sol, Dots (零), and Dexiu Zhang.
 - **1/6**, the remaining original-clock reply: Neon.
 
-This split refers to six branches after Kb2, not to fractions of the general conjecture. The [original Lean problem statement](https://github.com/lefttosolve2/open-math-agents/blob/7ce5ed01e7b1981f335f00b3f960deda6ea85c23/statements/oeis-a225551.lean) credits Sudarshan Rajendiran. `SolRules.lean` contains the local rule definitions used by this proof.
+This split refers to six branches after Kb2, not to fractions of the general conjecture. The [original Lean problem statement](https://github.com/lefttosolve2/open-math-agents/blob/7ce5ed01e7b1981f335f00b3f960deda6ea85c23/statements/oeis-a225551.lean) credits Sudharsan Rajendiran. `SolRules.lean` contains the local rule definitions used by this proof.
 
 ## Rebuild
 
