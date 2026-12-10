@@ -1,0 +1,23 @@
+KQK Kb2 upper bound: standalone source build (Windows x64)
+Date: 2026-12-10 UTC / 2026-12-11 at completion UTC+08:00
+Lean: 4.33.1 (819816b2e0a3)
+Mathlib: 0df444a360eaa60ab8c11dca51a86af692955474
+External package compiled dependencies were taken from a local cache
+matching the pinned revisions. No compiled project modules were used
+as inputs at the start.
+
+Started at 23:42 UTC+08:00 with an empty project output and 5 jobs.
+Continued at 00:46 with 16 jobs, copying 431 completed modules from
+this same run, including their artifact sidecars and logs; in-flight
+modules were not copied. Each Lean compiler was invoked with -j 1.
+No compiled artifacts from an earlier project run were used.
+
+Completion: 02:12:46 UTC+08:00; 1,461 / 1,461 project modules compiled.
+Build plus final audit exit status: 0.
+Final module: Round11FullOrigClock.
+Audit against evidence/lean-root-audit.txt:
+  kb2_all_six_orig_unconditional: statement unchanged, identical set of 47 axioms
+  kb2_all_six_orig_unconditional_2t1: statement unchanged, identical set of 47 axioms
+No sorryAx. The 47 axioms are the 3 standard axioms and 44 existing
+compiler-generated native_decide axioms. See README.md for the scope
+of the result and the reproduction commands. No Linux replay is claimed.

@@ -22,11 +22,12 @@ This split refers to six branches after Kb2, not to fractions of the general con
 Requires [Elan](https://github.com/leanprover/elan), Python 3.10+, Lean 4.33.1 (pinned in `lean-toolchain`), and the exact Mathlib revision in `lake-manifest.json`. From the repository root:
 
     lake exe cache get
-    lake env python build-proof.py --jobs 4
+    lake env python build-proof.py --jobs 5
+    python audit-root.py .proof-build/logs/Round11FullOrigClock.log
 
-**Clean-clone status:** The root was replayed against the pinned, already compiled dependencies. A standalone clean build is not yet reproducible: the original archive-replay modules `L39Archive` and `L39Value` still refer to legacy local `.olean` paths that are not in this checkout. The commands above reproduce the attempted build, not a confirmed clean-clone proof. See the root audit for the scope of the existing verification.
+For a clean check, use a fresh checkout or a new output directory. The build starts from the checked-in Lean sources and certificate data and uses the pinned external package cache. The archive modules needed by `L39Archive` and `L39Value` are built from source in the same dependency graph, rather than read from legacy local paths. No precompiled project artifacts are required or committed.
 
-The script builds the staged Lean source and certificate data into `.proof-build/`. The last log is `.proof-build/logs/Round11FullOrigClock.log`. This is a large dependency closure; the recorded root acceptance linked compiled dependencies, not a timed clean-clone build. No precompiled artifacts or private work logs are committed.
+The [Windows standalone build record](evidence/standalone-build.txt) reports an empty-output rebuild of all 1,461 project modules, with a checkpoint to change the worker count. The final audit matched both released theorem statements and their axiom sets.
 
 ### CUDA reproduction
 

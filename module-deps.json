@@ -7881,5 +7881,964 @@
   "SixthWideSeam": [
     "SixthWideDeep",
     "RightDeepSeam"
+  ],
+  "OMAStatements.S_oeis_a225551": [
+    "Mathlib"
+  ],
+  "JointLower": [
+    "DiagonalResult"
+  ],
+  "DiagonalResult": [
+    "Square",
+    "Replies"
+  ],
+  "Replies": [
+    "EastReply"
+  ],
+  "EastReply": [
+    "EvenShared"
+  ],
+  "EvenShared": [
+    "BCases",
+    "BGeometry"
+  ],
+  "BGeometry": [
+    "EvenTight"
+  ],
+  "EvenTight": [
+    "TightTen",
+    "KingFirst"
+  ],
+  "KingFirst": [
+    "SharedOrigins",
+    "TurnSupport"
+  ],
+  "TurnSupport": [
+    "SharedWitness"
+  ],
+  "SharedWitness": [
+    "SharedGate"
+  ],
+  "SharedGate": [
+    "SharedCopy"
+  ],
+  "SharedCopy": [
+    "SharedRail",
+    "SharedSmall"
+  ],
+  "SharedSmall": [
+    "FringeKernel"
+  ],
+  "FringeKernel": [
+    "Kernel"
+  ],
+  "Kernel": [
+    "Result"
+  ],
+  "Result": [
+    "Follow",
+    "High",
+    "Certificates"
+  ],
+  "Certificates": [
+    "Window"
+  ],
+  "Window": [
+    "BridgeFinish"
+  ],
+  "BridgeFinish": [
+    "FinishRules"
+  ],
+  "FinishRules": [
+    "Mathlib"
+  ],
+  "High": [
+    "RunLib"
+  ],
+  "RunLib": [
+    "Rail"
+  ],
+  "Rail": [
+    "FinishRules"
+  ],
+  "Follow": [
+    "RunLib"
+  ],
+  "SharedRail": [
+    "CenterEntry"
+  ],
+  "CenterEntry": [
+    "SeamResult"
+  ],
+  "SeamResult": [
+    "SeamChase",
+    "SeamStrip",
+    "SeamRegression"
+  ],
+  "SeamRegression": [
+    "SeamSnap"
+  ],
+  "SeamSnap": [
+    "SeamData"
+  ],
+  "SeamData": [
+    "SeamBase"
+  ],
+  "SeamBase": [
+    "Receipt",
+    "WestChecks"
+  ],
+  "WestChecks": [
+    "WestBlock0",
+    "WestBlock512",
+    "WestBlock1024",
+    "WestBlock1536",
+    "WestBlock2048",
+    "WestBlock2560",
+    "WestBlock3072"
+  ],
+  "WestBlock3072": [
+    "WestData"
+  ],
+  "WestData": [
+    "Approach"
+  ],
+  "Approach": [
+    "PolicyChecks"
+  ],
+  "PolicyChecks": [
+    "Strategy",
+    "Gate"
+  ],
+  "Gate": [
+    "Direction"
+  ],
+  "Direction": [
+    "Closed"
+  ],
+  "Closed": [
+    "Entries",
+    "Reach",
+    "BaseChecks"
+  ],
+  "BaseChecks": [
+    "Check00",
+    "Check01",
+    "Check02",
+    "Check03",
+    "Check04",
+    "Check05",
+    "Check06",
+    "Check07",
+    "Check08",
+    "Check09",
+    "Check10",
+    "Check11",
+    "Check12",
+    "Check13",
+    "Check14",
+    "Check15",
+    "Check16",
+    "Check17"
+  ],
+  "Check17": [
+    "Ranges"
+  ],
+  "Ranges": [
+    "Board"
+  ],
+  "Board": [
+    "Packed"
+  ],
+  "Packed": [
+    "Data"
+  ],
+  "Data": [
+    "Kernel"
+  ],
+  "Check16": [
+    "Ranges"
+  ],
+  "Check15": [
+    "Ranges"
+  ],
+  "Check14": [
+    "Ranges"
+  ],
+  "Check13": [
+    "Ranges"
+  ],
+  "Check12": [
+    "Ranges"
+  ],
+  "Check11": [
+    "Ranges"
+  ],
+  "Check10": [
+    "Ranges"
+  ],
+  "Check09": [
+    "Ranges"
+  ],
+  "Check08": [
+    "Ranges"
+  ],
+  "Check07": [
+    "Ranges"
+  ],
+  "Check06": [
+    "Ranges"
+  ],
+  "Check05": [
+    "Ranges"
+  ],
+  "Check04": [
+    "Ranges"
+  ],
+  "Check03": [
+    "Ranges"
+  ],
+  "Check02": [
+    "Ranges"
+  ],
+  "Check01": [
+    "Ranges"
+  ],
+  "Check00": [
+    "Ranges"
+  ],
+  "Reach": [
+    "Timed"
+  ],
+  "Timed": [
+    "Result"
+  ],
+  "Entries": [
+    "Board",
+    "Side",
+    "Timed"
+  ],
+  "Side": [
+    "Result"
+  ],
+  "Strategy": [
+    "Direction"
+  ],
+  "WestBlock2560": [
+    "WestData"
+  ],
+  "WestBlock2048": [
+    "WestData"
+  ],
+  "WestBlock1536": [
+    "WestData"
+  ],
+  "WestBlock1024": [
+    "WestData"
+  ],
+  "WestBlock512": [
+    "WestData"
+  ],
+  "WestBlock0": [
+    "WestData"
+  ],
+  "Receipt": [
+    "Routes",
+    "SkewResult"
+  ],
+  "SkewResult": [
+    "Snap"
+  ],
+  "Snap": [
+    "Landing",
+    "Pursuit"
+  ],
+  "Pursuit": [
+    "SquareRoutes",
+    "LandingBase"
+  ],
+  "LandingBase": [
+    "GapData"
+  ],
+  "GapData": [
+    "KeeperResult"
+  ],
+  "KeeperResult": [
+    "KeeperData"
+  ],
+  "KeeperData": [
+    "KeeperBridge"
+  ],
+  "KeeperBridge": [
+    "Flight",
+    "TurnChecks",
+    "CapChecks"
+  ],
+  "CapChecks": [
+    "CapBlock0",
+    "CapBlock512",
+    "CapBlock1024",
+    "CapBlock1536"
+  ],
+  "CapBlock1536": [
+    "CapData"
+  ],
+  "CapData": [
+    "Approach"
+  ],
+  "CapBlock1024": [
+    "CapData"
+  ],
+  "CapBlock512": [
+    "CapData"
+  ],
+  "CapBlock0": [
+    "CapData"
+  ],
+  "TurnChecks": [
+    "TurnBlock0",
+    "TurnBlock512",
+    "TurnBlock1024",
+    "TurnBlock1536",
+    "TurnBlock2048",
+    "TurnBlock2560",
+    "TurnBlock3072"
+  ],
+  "TurnBlock3072": [
+    "TurnData"
+  ],
+  "TurnData": [
+    "Approach"
+  ],
+  "TurnBlock2560": [
+    "TurnData"
+  ],
+  "TurnBlock2048": [
+    "TurnData"
+  ],
+  "TurnBlock1536": [
+    "TurnData"
+  ],
+  "TurnBlock1024": [
+    "TurnData"
+  ],
+  "TurnBlock512": [
+    "TurnData"
+  ],
+  "TurnBlock0": [
+    "TurnData"
+  ],
+  "Flight": [
+    "SourceTree"
+  ],
+  "SourceTree": [
+    "SideCut",
+    "Skew"
+  ],
+  "Skew": [
+    "SkewImports"
+  ],
+  "SkewImports": [
+    "RunLib"
+  ],
+  "SideCut": [
+    "Funded"
+  ],
+  "Funded": [
+    "Delayed",
+    "Ledger"
+  ],
+  "Ledger": [
+    "Reflected"
+  ],
+  "Reflected": [
+    "EarlySupport"
+  ],
+  "EarlySupport": [
+    "CopyClock"
+  ],
+  "CopyClock": [
+    "ShortTail"
+  ],
+  "ShortTail": [
+    "InteriorCopy"
+  ],
+  "InteriorCopy": [
+    "DeepArrival"
+  ],
+  "DeepArrival": [
+    "FringeResult",
+    "Side",
+    "FileMirror"
+  ],
+  "FileMirror": [
+    "RunLib"
+  ],
+  "FringeResult": [
+    "FringeChecked",
+    "Residual",
+    "Declared"
+  ],
+  "Declared": [
+    "FringeKernel",
+    "Mirror"
+  ],
+  "Mirror": [
+    "RunLib"
+  ],
+  "Residual": [
+    "Balanced",
+    "Corners"
+  ],
+  "Corners": [
+    "Case13R11",
+    "Case15R11",
+    "Case15R12",
+    "Mirror",
+    "Case14R11",
+    "Case14R12",
+    "Case17R12"
+  ],
+  "Case17R12": [
+    "CornerKernel"
+  ],
+  "CornerKernel": [
+    "Kernel"
+  ],
+  "Case14R12": [
+    "CornerKernel"
+  ],
+  "Case14R11": [
+    "CornerKernel"
+  ],
+  "Case15R12": [
+    "CornerKernel"
+  ],
+  "Case15R11": [
+    "CornerKernel"
+  ],
+  "Case13R11": [
+    "CornerKernel"
+  ],
+  "Balanced": [
+    "Narrow",
+    "CapChecks",
+    "WestChecks"
+  ],
+  "Narrow": [
+    "PivotChecks",
+    "Mirror",
+    "Aligned"
+  ],
+  "Aligned": [
+    "TurnChecks",
+    "Paid"
+  ],
+  "Paid": [
+    "PolicyChecks",
+    "TimedCut",
+    "Types"
+  ],
+  "Types": [
+    "Relative"
+  ],
+  "Relative": [
+    "Reach"
+  ],
+  "TimedCut": [
+    "Relative"
+  ],
+  "PivotChecks": [
+    "PivotBlock0",
+    "PivotBlock512",
+    "PivotBlock1024"
+  ],
+  "PivotBlock1024": [
+    "PivotData"
+  ],
+  "PivotData": [
+    "Approach"
+  ],
+  "PivotBlock512": [
+    "PivotData"
+  ],
+  "PivotBlock0": [
+    "PivotData"
+  ],
+  "FringeChecked": [
+    "FringePart0",
+    "FringePart640",
+    "FringePart1280",
+    "FringePart1920",
+    "FringePart2560",
+    "FringePart3200",
+    "FringePart3840",
+    "FringePart4480",
+    "FringePart5120",
+    "FringePart5760",
+    "FringePart6400",
+    "FringePart7040",
+    "FringePart7680",
+    "FringePart8320",
+    "FringePart8960",
+    "FringePart9600",
+    "FringePart10240",
+    "FringePart10880",
+    "FringePart11520",
+    "FringePart12160",
+    "FringePart12800",
+    "FringePart13440",
+    "FringePart14080",
+    "FringePart14720",
+    "FringePart15360",
+    "FringePart16000",
+    "FringePart16640",
+    "FringePart17280",
+    "FringePart17920",
+    "FringePart18560",
+    "FringePart19200",
+    "FringePart19840",
+    "FringePart20480",
+    "FringePart21120",
+    "FringePart21760",
+    "FringePart22400",
+    "FringePart23040",
+    "FringePart23680",
+    "FringePart24320",
+    "FringePart24960",
+    "FringePart25600",
+    "FringePart26240",
+    "FringePart26880",
+    "FringePart27520",
+    "FringePart28160",
+    "FringePart28800",
+    "FringePart29440",
+    "FringePart30080",
+    "FringePart30720",
+    "FringePart31360",
+    "FringePart32000",
+    "FringePart32640",
+    "FringePart33280"
+  ],
+  "FringePart33280": [
+    "FringeData"
+  ],
+  "FringeData": [
+    "FringeKernel"
+  ],
+  "FringePart32640": [
+    "FringeData"
+  ],
+  "FringePart32000": [
+    "FringeData"
+  ],
+  "FringePart31360": [
+    "FringeData"
+  ],
+  "FringePart30720": [
+    "FringeData"
+  ],
+  "FringePart30080": [
+    "FringeData"
+  ],
+  "FringePart29440": [
+    "FringeData"
+  ],
+  "FringePart28800": [
+    "FringeData"
+  ],
+  "FringePart28160": [
+    "FringeData"
+  ],
+  "FringePart27520": [
+    "FringeData"
+  ],
+  "FringePart26880": [
+    "FringeData"
+  ],
+  "FringePart26240": [
+    "FringeData"
+  ],
+  "FringePart25600": [
+    "FringeData"
+  ],
+  "FringePart24960": [
+    "FringeData"
+  ],
+  "FringePart24320": [
+    "FringeData"
+  ],
+  "FringePart23680": [
+    "FringeData"
+  ],
+  "FringePart23040": [
+    "FringeData"
+  ],
+  "FringePart22400": [
+    "FringeData"
+  ],
+  "FringePart21760": [
+    "FringeData"
+  ],
+  "FringePart21120": [
+    "FringeData"
+  ],
+  "FringePart20480": [
+    "FringeData"
+  ],
+  "FringePart19840": [
+    "FringeData"
+  ],
+  "FringePart19200": [
+    "FringeData"
+  ],
+  "FringePart18560": [
+    "FringeData"
+  ],
+  "FringePart17920": [
+    "FringeData"
+  ],
+  "FringePart17280": [
+    "FringeData"
+  ],
+  "FringePart16640": [
+    "FringeData"
+  ],
+  "FringePart16000": [
+    "FringeData"
+  ],
+  "FringePart15360": [
+    "FringeData"
+  ],
+  "FringePart14720": [
+    "FringeData"
+  ],
+  "FringePart14080": [
+    "FringeData"
+  ],
+  "FringePart13440": [
+    "FringeData"
+  ],
+  "FringePart12800": [
+    "FringeData"
+  ],
+  "FringePart12160": [
+    "FringeData"
+  ],
+  "FringePart11520": [
+    "FringeData"
+  ],
+  "FringePart10880": [
+    "FringeData"
+  ],
+  "FringePart10240": [
+    "FringeData"
+  ],
+  "FringePart9600": [
+    "FringeData"
+  ],
+  "FringePart8960": [
+    "FringeData"
+  ],
+  "FringePart8320": [
+    "FringeData"
+  ],
+  "FringePart7680": [
+    "FringeData"
+  ],
+  "FringePart7040": [
+    "FringeData"
+  ],
+  "FringePart6400": [
+    "FringeData"
+  ],
+  "FringePart5760": [
+    "FringeData"
+  ],
+  "FringePart5120": [
+    "FringeData"
+  ],
+  "FringePart4480": [
+    "FringeData"
+  ],
+  "FringePart3840": [
+    "FringeData"
+  ],
+  "FringePart3200": [
+    "FringeData"
+  ],
+  "FringePart2560": [
+    "FringeData"
+  ],
+  "FringePart1920": [
+    "FringeData"
+  ],
+  "FringePart1280": [
+    "FringeData"
+  ],
+  "FringePart640": [
+    "FringeData"
+  ],
+  "FringePart0": [
+    "FringeData"
+  ],
+  "Delayed": [
+    "Reflected",
+    "Pocket"
+  ],
+  "Pocket": [
+    "FourKernel"
+  ],
+  "FourKernel": [
+    "Kernel"
+  ],
+  "SquareRoutes": [
+    "SquareResult"
+  ],
+  "SquareResult": [
+    "SmallData"
+  ],
+  "SmallData": [
+    "SmallBridge"
+  ],
+  "SmallBridge": [
+    "SquareData",
+    "FringeChecked",
+    "WestChecks"
+  ],
+  "SquareData": [
+    "KeeperResult"
+  ],
+  "Landing": [
+    "LandingBase"
+  ],
+  "Routes": [
+    "SquareRoutes"
+  ],
+  "SeamStrip": [
+    "SeamPart0",
+    "SeamPart1",
+    "SeamPart2",
+    "SeamPart3",
+    "SeamPart4",
+    "SeamPart5",
+    "SeamPart6",
+    "SeamPart7",
+    "SeamPart8",
+    "SeamPart9",
+    "SeamPart10",
+    "SeamPart11",
+    "SeamPart12",
+    "SeamPart13",
+    "SeamPart14",
+    "SeamPart15",
+    "SeamPart16",
+    "SeamPart17",
+    "SeamPart18",
+    "SeamPart19",
+    "SeamPart20",
+    "SeamPart21",
+    "SeamPart22",
+    "SeamPart23",
+    "SeamPart24",
+    "SeamPart25",
+    "SeamPart26",
+    "SeamPart27",
+    "SeamLinks"
+  ],
+  "SeamLinks": [
+    "SeamPacked"
+  ],
+  "SeamPacked": [
+    "Board"
+  ],
+  "SeamPart27": [
+    "SeamPacked"
+  ],
+  "SeamPart26": [
+    "SeamPacked"
+  ],
+  "SeamPart25": [
+    "SeamPacked"
+  ],
+  "SeamPart24": [
+    "SeamPacked"
+  ],
+  "SeamPart23": [
+    "SeamPacked"
+  ],
+  "SeamPart22": [
+    "SeamPacked"
+  ],
+  "SeamPart21": [
+    "SeamPacked"
+  ],
+  "SeamPart20": [
+    "SeamPacked"
+  ],
+  "SeamPart19": [
+    "SeamPacked"
+  ],
+  "SeamPart18": [
+    "SeamPacked"
+  ],
+  "SeamPart17": [
+    "SeamPacked"
+  ],
+  "SeamPart16": [
+    "SeamPacked"
+  ],
+  "SeamPart15": [
+    "SeamPacked"
+  ],
+  "SeamPart14": [
+    "SeamPacked"
+  ],
+  "SeamPart13": [
+    "SeamPacked"
+  ],
+  "SeamPart12": [
+    "SeamPacked"
+  ],
+  "SeamPart11": [
+    "SeamPacked"
+  ],
+  "SeamPart10": [
+    "SeamPacked"
+  ],
+  "SeamPart9": [
+    "SeamPacked"
+  ],
+  "SeamPart8": [
+    "SeamPacked"
+  ],
+  "SeamPart7": [
+    "SeamPacked"
+  ],
+  "SeamPart6": [
+    "SeamPacked"
+  ],
+  "SeamPart5": [
+    "SeamPacked"
+  ],
+  "SeamPart4": [
+    "SeamPacked"
+  ],
+  "SeamPart3": [
+    "SeamPacked"
+  ],
+  "SeamPart2": [
+    "SeamPacked"
+  ],
+  "SeamPart1": [
+    "SeamPacked"
+  ],
+  "SeamPart0": [
+    "SeamPacked"
+  ],
+  "SeamChase": [
+    "SeamSnap",
+    "SeamWest"
+  ],
+  "SeamWest": [
+    "Receipt"
+  ],
+  "SharedOrigins": [
+    "SharedOpening"
+  ],
+  "SharedOpening": [
+    "SharedWitness"
+  ],
+  "TightTen": [
+    "WestClock"
+  ],
+  "WestClock": [
+    "OpenRoof"
+  ],
+  "OpenRoof": [
+    "RoofPlans",
+    "RoofGeom"
+  ],
+  "RoofGeom": [
+    "WestBands"
+  ],
+  "WestBands": [
+    "EvenHistory"
+  ],
+  "EvenHistory": [
+    "EvenWindow"
+  ],
+  "EvenWindow": [
+    "ApproachGeom",
+    "WindowPlans"
+  ],
+  "WindowPlans": [
+    "WindowFacts"
+  ],
+  "WindowFacts": [
+    "SouthHistory"
+  ],
+  "SouthHistory": [
+    "SouthTurn",
+    "EastHistory",
+    "SouthSupport"
+  ],
+  "SouthSupport": [
+    "PocketApproach",
+    "PocketChecked"
+  ],
+  "PocketChecked": [
+    "PocketData",
+    "Follow"
+  ],
+  "PocketData": [
+    "FringeKernel"
+  ],
+  "PocketApproach": [
+    "CenterLink",
+    "Follow"
+  ],
+  "CenterLink": [
+    "EastSwitch"
+  ],
+  "EastSwitch": [
+    "JointRail"
+  ],
+  "JointRail": [
+    "KingFirst"
+  ],
+  "EastHistory": [
+    "CenterLink"
+  ],
+  "SouthTurn": [
+    "CenterLink",
+    "SmallFloor"
+  ],
+  "SmallFloor": [
+    "Window"
+  ],
+  "ApproachGeom": [
+    "WindowFacts"
+  ],
+  "RoofPlans": [
+    "WestBands"
+  ],
+  "BCases": [
+    "EvenTight"
+  ],
+  "Square": [
+    "SquareTen"
+  ],
+  "SquareTen": [
+    "EastReply"
+  ],
+  "RefugeThree": [
+    "JointLower"
+  ],
+  "CornerHold": [
+    "RefugeThree"
+  ],
+  "CappedClock": [
+    "CornerHold"
   ]
 }

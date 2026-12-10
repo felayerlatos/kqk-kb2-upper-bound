@@ -18,12 +18,8 @@ kernel checking them in the current light rule environment.
 -/
 namespace OMA.S_oeis_a225551.SolLower39
 
-private def legacyInputs39 : List System.FilePath :=
-  ["../../odd-cap/.build/CappedClock.olean",
-   "../../three-retreat/.build/CornerHold.olean",
-   "../../three-retreat/.build/RefugeThree.olean",
-   "../../contact-refuge/.build/JointLower.olean",
-   "../../centre-budget/.build/OMAStatements/S_oeis_a225551.olean"]
+private def legacyInputs39 : List Name :=
+  [`CappedClock, `CornerHold, `RefugeThree, `JointLower, `OMAStatements.S_oeis_a225551]
 
 private def libraryParts39 : List Name :=
   [`Mathlib.Algebra.Order.SuccPred, `Mathlib.Data.Nat.Cast.Order.Ring]
@@ -58,7 +54,8 @@ elab "recheck_kqk_archive_39" : command => do
   let base ← getEnv
   let next ← Command.liftIO do
     let mut all : Std.HashMap Name ConstantInfo := {}
-    for path in legacyInputs39 do
+    for moduleName in legacyInputs39 do
+      let path ← findOLean moduleName
       let (data, _) ← readModuleData path
       for info in data.constants do
         all := all.insert info.name info

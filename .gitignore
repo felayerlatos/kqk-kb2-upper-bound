@@ -6,3 +6,5 @@
 __pycache__/
 export-local.py
 choose-local.json
+/.proof-build-*/
+/local-stage-archives.py

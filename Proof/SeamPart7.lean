@@ -1,0 +1,40 @@
+import SeamPacked
+namespace OMA.S_oeis_a225551.Seam.Edge
+open TimedHandoff StraightTurn
+set_option maxHeartbeats 0
+set_option maxRecDepth 100000
+
+private theorem z3584 : Section 3584 3600 := batch (by decide +kernel)
+private theorem z3600 : Section 3600 3616 := batch (by decide +kernel)
+private theorem z3616 : Section 3616 3632 := batch (by decide +kernel)
+private theorem z3632 : Section 3632 3648 := batch (by decide +kernel)
+private theorem z3648 : Section 3648 3664 := batch (by decide +kernel)
+private theorem z3664 : Section 3664 3680 := batch (by decide +kernel)
+private theorem z3680 : Section 3680 3696 := batch (by decide +kernel)
+private theorem z3696 : Section 3696 3712 := batch (by decide +kernel)
+private theorem z3712 : Section 3712 3728 := batch (by decide +kernel)
+private theorem z3728 : Section 3728 3744 := batch (by decide +kernel)
+private theorem z3744 : Section 3744 3760 := batch (by decide +kernel)
+private theorem z3760 : Section 3760 3776 := batch (by decide +kernel)
+private theorem z3776 : Section 3776 3792 := batch (by decide +kernel)
+private theorem z3792 : Section 3792 3808 := batch (by decide +kernel)
+private theorem z3808 : Section 3808 3824 := batch (by decide +kernel)
+private theorem z3824 : Section 3824 3840 := batch (by decide +kernel)
+private theorem z3840 : Section 3840 3856 := batch (by decide +kernel)
+private theorem z3856 : Section 3856 3872 := batch (by decide +kernel)
+private theorem z3872 : Section 3872 3888 := batch (by decide +kernel)
+private theorem z3888 : Section 3888 3904 := batch (by decide +kernel)
+private theorem z3904 : Section 3904 3920 := batch (by decide +kernel)
+private theorem z3920 : Section 3920 3936 := batch (by decide +kernel)
+private theorem z3936 : Section 3936 3952 := batch (by decide +kernel)
+private theorem z3952 : Section 3952 3968 := batch (by decide +kernel)
+private theorem z3968 : Section 3968 3984 := batch (by decide +kernel)
+private theorem z3984 : Section 3984 4000 := batch (by decide +kernel)
+private theorem z4000 : Section 4000 4016 := batch (by decide +kernel)
+private theorem z4016 : Section 4016 4032 := batch (by decide +kernel)
+private theorem z4032 : Section 4032 4048 := batch (by decide +kernel)
+private theorem z4048 : Section 4048 4064 := batch (by decide +kernel)
+private theorem z4064 : Section 4064 4080 := batch (by decide +kernel)
+private theorem z4080 : Section 4080 4096 := batch (by decide +kernel)
+theorem seg3584 : Section 3584 4096 := (join (join (join (join (join z3584 z3600) (join z3616 z3632)) (join (join z3648 z3664) (join z3680 z3696))) (join (join (join z3712 z3728) (join z3744 z3760)) (join (join z3776 z3792) (join z3808 z3824)))) (join (join (join (join z3840 z3856) (join z3872 z3888)) (join (join z3904 z3920) (join z3936 z3952))) (join (join (join z3968 z3984) (join z4000 z4016)) (join (join z4032 z4048) (join z4064 z4080)))))
+end OMA.S_oeis_a225551.Seam.Edge

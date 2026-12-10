@@ -14,7 +14,13 @@ build=(root/args.output).resolve()
 graph=json.loads((root/'module-deps.json').read_text())
 def modpath(module,ext):
     return Path(*module.split('.')).with_suffix(ext)
-edges={m:set(ds)&graph.keys() for m,ds in graph.items()}
+# These modules read archive metadata and replay the selected declarations.
+# They must be built first, but cannot be normal imports (overlapping chess declarations).
+archives=json.loads((root/'archive-deps.json').read_text())
+for m,ds in archives.items():
+    if m not in graph or set(ds)-graph.keys():
+        raise SystemExit(f'invalid archive dependency entry: {m} -> {ds}')
+edges={m:(set(ds)&graph.keys())|set(archives.get(m,[])) for m,ds in graph.items()}
 followers={m:[] for m in edges}
 for m,ds in edges.items():
     if not (src/modpath(m,'.lean')).is_file(): raise SystemExit(f'missing source: {m}')
@@ -39,8 +45,11 @@ def compile(m):
     dest=build/modpath(m,'.olean');dest.parent.mkdir(parents=True,exist_ok=True)
     log=logs/modpath(m,'.log');log.parent.mkdir(parents=True,exist_ok=True)
     with log.open('wb') as f:
-        r=subprocess.run([args.lean,'-j','1','-o',str(dest),str(modpath(m,'.lean'))],
-                         cwd=src,env=env,stdout=f,stderr=subprocess.STDOUT)
+        # Keep a directory in the input path for Lean's include_str/include_bin.
+        # --root preserves module names independently of the checkout location.
+        source=src/modpath(m,'.lean')
+        r=subprocess.run([args.lean,'-j','1',f'--root={src}','-o',str(dest),str(source.relative_to(root))],
+                         cwd=root,env=env,stdout=f,stderr=subprocess.STDOUT)
     if r.returncode:raise RuntimeError(f'{m}: see {log}')
     return m
 if args.jobs<1:raise SystemExit('--jobs must be positive')
