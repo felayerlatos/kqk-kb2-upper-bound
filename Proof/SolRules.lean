@@ -1,4 +1,4 @@
-/-!
+/-
 Adapted from lefttosolve2/open-math-agents, statements/oeis-a225551.lean,
 commit 7ce5ed01e7b1981f335f00b3f960deda6ea85c23 (credit: Sudharsan Rajendiran).
 Changes in this repository: narrowed the imports, omitted the open-problem
