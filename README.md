@@ -24,6 +24,8 @@ Requires [Elan](https://github.com/leanprover/elan), Python 3.10+, Lean 4.33.1 (
     lake exe cache get
     lake env python build-proof.py --jobs 4
 
+**Clean-clone status:** The root was replayed against the pinned, already compiled dependencies. A standalone clean build is not yet reproducible: the original archive-replay modules `L39Archive` and `L39Value` still refer to legacy local `.olean` paths that are not in this checkout. The commands above reproduce the attempted build, not a confirmed clean-clone proof. See the root audit for the scope of the existing verification.
+
 The script builds the staged Lean source and certificate data into `.proof-build/`. The last log is `.proof-build/logs/Round11FullOrigClock.log`. This is a large dependency closure; the recorded root acceptance linked compiled dependencies, not a timed clean-clone build. No precompiled artifacts or private work logs are committed.
 
 ### CUDA reproduction
